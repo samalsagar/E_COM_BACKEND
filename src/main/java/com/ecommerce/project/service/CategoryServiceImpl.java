@@ -38,7 +38,13 @@ public class CategoryServiceImpl implements CategoryService{
         return "Category with id " + categoryId + " deleted successfully";
     }
 
-    public String getMyName(){
+    public String getSagarName(){
         return "Sagar Samal";
     }
+
+    public String getEreshaName(){
+        return "Eresha Eresha";
+    }
+
+
 }
